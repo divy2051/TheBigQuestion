@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Be My Valentine?</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+  margin: 0;
+  height: 100vh;
+  background: url("Screenshot\ 2025-12-07\ 081033.png") no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", sans-serif;
+}
+
+
+    .card {
+      background: white;
+      padding: 40px 30px;
+      border-radius: 20px;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+      max-width: 350px;
+      width: 90%;
+    }
+
+    h1 {
+      color: #e63946;
+      margin-bottom: 10px;
+      font-size: 28px;
+    }
+
+    p {
+      color: #555;
+      margin-bottom: 30px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    button {
+      padding: 12px;
+      font-size: 16px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .yes {
+      background: #ffb703;
+    }
+
+    .hell-yes {
+      background: #e63946;
+      color: white;
+    }
+
+    .obviously {
+      background: #06d6a0;
+      color: white;
+    }
+
+    .message {
+      margin-top: 25px;
+      font-size: 18px;
+      color: #333;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Will you be my Valentine? ❤️</h1>
+    <p>I was hoping you’d say yes… but no pressure</p>
+
+    <div class="buttons">
+      <button class="yes" onclick="showMessage()">Yes</button>
+      <button class="hell-yes" onclick="showMessage()">Hell Yes</button>
+      <button class="obviously" onclick="showMessage()">Obviously</button>
+    </div>
+
+    <div class="message" id="message">
+      Ab mai itna bhi kuch khaas nahi 💕
+    </div>
+  </div>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
